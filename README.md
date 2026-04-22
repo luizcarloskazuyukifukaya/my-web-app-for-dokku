@@ -45,3 +45,22 @@ If this application requires sensitive information (API keys, database credentia
    dokku config:set my-web-app MY_SECRET_KEY=your_value
    ```
 3. In the code, access these via `process.env.MY_SECRET_KEY`.
+
+## GitHub Setup
+To push this code to your own GitHub repository:
+1. Create a new repository on GitHub.
+2. Add the remote:
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/my-web-app-for-dokku.git
+   ```
+3. Push the code:
+   ```bash
+   git push -u origin main
+   ```
+
+## Handling Secrets Locally
+1. Copy the template to a real .env file:
+   ```bash
+   cp .env.template .env
+   ```
+2. Edit `.env` and add your secrets. This file is ignored by Git and will not be pushed to GitHub.
